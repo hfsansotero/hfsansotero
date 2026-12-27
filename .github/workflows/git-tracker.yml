@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p gifs
           rm -f gifs/*
-          cp private/gifs/ascii-night-walk/ascii-night-walk.webp gifs/
+          cp private/gifs/ascii-shore/ascii-shore.webp gifs/
       - name: Commit the banner if it changed
         run: |
           git add gifs
