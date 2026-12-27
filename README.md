@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="gifs/ascii-skull.gif" width="100%" alt="A skull smoking a cigarette after Van Gogh, drawn with ASCII letters: the ember flares and the smoke curls away">
+  <img src="gifs/ascii-night-walk.webp" width="100%" alt="A first-person walk at night through torii gates and cherry trees, drawn with points of light that turn into ASCII letters as they get close">
 </p>
